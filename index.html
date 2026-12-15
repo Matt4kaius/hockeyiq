@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#101d32">
+  <link rel="apple-touch-icon" href="/icon-192.png">
+  <title>HockeyIQ · Team Operations</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <section id="access" class="access"></section>
+  <div class="shell" hidden>
+    <aside>
+      <a class="brand" href="#overview"><span class="mark">H<span>↗</span></span> Hockey<span>IQ</span></a>
+      <label class="team-label" for="team">TEAM WORKSPACE</label>
+      <select id="team"></select>
+      <nav aria-label="Workspace">
+        <a href="#overview"><span>◫</span> Overview</a>
+        <a href="#games"><span>▤</span> Games</a>
+        <a href="#roster"><span>♙</span> Roster</a>
+        <a href="#events"><span>◇</span> Events</a>
+        <a href="#reports"><span>▥</span> Reports</a>
+      </nav>
+      <nav aria-label="Account"><a href="#organization"><span>⚙</span> Organization</a></nav><div class="local" id="connection">Online</div>
+    </aside>
+    <div class="surface">
+      <header><span id="crumb">Team Operations</span><div class="actions"><button id="add-team" data-action="team">＋ Add team</button><button data-action="signout">Sign out</button></div></header>
+      <main id="view"><p>Loading workspace…</p></main>
+      <p id="notice" role="status"></p>
+    </div>
+  </div>
+  <dialog id="dialog"><form id="editor"><div class="dialog-head"><h2 id="form-title"></h2><button type="button" data-action="close" aria-label="Close">×</button></div><div id="fields"></div><footer><button type="button" data-action="close">Cancel</button><button class="primary" id="submit">Save</button></footer><p id="form-error" role="alert"></p></form></dialog>
+  <section id="print"></section>
+  <script src="/vendor/jspdf.js" defer></script>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
